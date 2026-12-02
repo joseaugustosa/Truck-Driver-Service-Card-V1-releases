@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1 Licenças",
-  "versao": "1.2",
-  "versionCode": 3,
-  "notas": "Gestão de utilizadores: autorizar ou retirar a permissão para emitir licenças.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/licencas-1.2/Truck-Driver-Service-Card-V1-Licencas-1.2.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/licencas-1.2",
-  "sha256": "2883f34bb99718ef7022a85d39195e1c666e987be0ecf49f3bb8aa7b3d5eabee"
+  "versao": "1.3",
+  "versionCode": 4,
+  "notas": "Ao abrir, procura e transfere a atualização oficial.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/licencas-1.3/Truck-Driver-Service-Card-V1-Licencas-1.3.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/licencas-1.3",
+  "sha256": "b0a42bb2180c91cbad9a9474a71f43b191f595ee2652daf31fb55f89767dc6f1"
 }
