@@ -2,8 +2,8 @@
   "aplicacao": "Truck Driver Service Card V1",
   "versao": "1.3",
   "versionCode": 4,
-  "notas": "Canal de atualizações aberto. Ainda sem APK publicada.",
-  "urlApk": null,
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases",
-  "sha256": null
+  "notas": "A aplicação só abre com uma licença válida. O ID da instalação mostra-se no primeiro ecrã e em Sobre.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.3/Truck-Driver-Service-Card-V1-1.3.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.3",
+  "sha256": "cb3841513a2533ff60cc9d191ce031171cdf0db2ae57da259fe1abdb10e4b46b"
 }
