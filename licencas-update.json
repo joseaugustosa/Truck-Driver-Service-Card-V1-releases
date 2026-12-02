@@ -2,8 +2,8 @@
   "aplicacao": "Truck Driver Service Card V1 Licenças",
   "versao": "1.0",
   "versionCode": 1,
-  "notas": "Canal de atualizações aberto. Ainda sem APK publicada.",
-  "urlApk": null,
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases",
-  "sha256": null
+  "notas": "Primeira versão da aplicação que emite e revoga licenças.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/licencas-1.0/Truck-Driver-Service-Card-V1-Licencas-1.0.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/licencas-1.0",
+  "sha256": "662b069b72cff925af558537852ff842048acec944555bcf5afce874e2d3705f"
 }
