@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.31",
-  "versionCode": 32,
-  "notas": "Anexar dias isolados (ex. carga e volta a casa) só ao serviço anterior ou seguinte. Menu inicial com ícones e letras maiores.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.31/Truck-Driver-Service-Card-V1-1.31.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.31",
-  "sha256": "7e7593c1dc24e79342ebf2845e53bacccfa698c3efe16275345dbf7c2a329280"
+  "versao": "1.32",
+  "versionCode": 33,
+  "notas": "Anexar também viagens a Espanha no mesmo dia. Numeração do maior com anexado entre parêntesis; total = soma dos dois valores.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.32/Truck-Driver-Service-Card-V1-1.32.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.32",
+  "sha256": "2c3e264817c6a148e0190a3cb153aaabd1820c3ad4b81b493cddea14fe58e7ca"
 }
