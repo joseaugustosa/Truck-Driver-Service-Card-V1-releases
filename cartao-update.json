@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.30",
-  "versionCode": 31,
-  "notas": "Cor de fundo independente da cor de destaque; mais tons; contraste automático do texto.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.30/Truck-Driver-Service-Card-V1-1.30.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.30",
-  "sha256": "82ac8676fdb3ce2af4a1cda0e7b1a4320dbde982c15877a300cad7f29a4ee487"
+  "versao": "1.31",
+  "versionCode": 32,
+  "notas": "Anexar dias isolados (ex. carga e volta a casa) só ao serviço anterior ou seguinte. Menu inicial com ícones e letras maiores.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.31/Truck-Driver-Service-Card-V1-1.31.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.31",
+  "sha256": "7e7593c1dc24e79342ebf2845e53bacccfa698c3efe16275345dbf7c2a329280"
 }
