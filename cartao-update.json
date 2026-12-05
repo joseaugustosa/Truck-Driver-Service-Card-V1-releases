@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.24",
-  "versionCode": 25,
-  "notas": "Novo fundo. Folgas nunca num ano anterior; sem dia livre no ano da dívida passam a acumuladas. Cores distintas: férias azul, folga vermelho, acumuladas âmbar e lilás.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.24/Truck-Driver-Service-Card-V1-1.24.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.24",
-  "sha256": "1f87b0dd794d3ed268cd65924364f01fb8e1f375f89105c44cbd812abc43c83b"
+  "versao": "1.25",
+  "versionCode": 26,
+  "notas": "No Agendamento e nos Acumulados, dias com trabalho ficam bloqueados para férias e folgas.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.25/Truck-Driver-Service-Card-V1-1.25.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.25",
+  "sha256": "a363dba75b61363053c021babab6c82bbdb67fe2057f360eee08521651261620"
 }
