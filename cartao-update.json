@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.32",
-  "versionCode": 33,
-  "notas": "Anexar também viagens a Espanha no mesmo dia. Numeração do maior com anexado entre parêntesis; total = soma dos dois valores.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.32/Truck-Driver-Service-Card-V1-1.32.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.32",
-  "sha256": "2c3e264817c6a148e0190a3cb153aaabd1820c3ad4b81b493cddea14fe58e7ca"
+  "versao": "1.33",
+  "versionCode": 34,
+  "notas": "Detalhe por dia após anexar serviços (com valor). Cor viva transparente nos dias com trabalho no calendário.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.33/Truck-Driver-Service-Card-V1-1.33.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.33",
+  "sha256": "adcbbb9e63d6172cd7336e70e1510d6bf172afa4451d1a0aae1385119c6551f9"
 }
