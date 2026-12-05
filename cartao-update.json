@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.15",
-  "versionCode": 16,
-  "notas": "Corrige a contagem de cargas e descargas por serviço na leitura do cartão: cada serviço conta só as operações da sua ranhura, sem arrastar as de outro serviço no mesmo veículo.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.15/Truck-Driver-Service-Card-V1-1.15.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.15",
-  "sha256": "acd033ca6574daec1ff68f16770eb8ed84edd2031b6109aa1617cc396dc6e220"
+  "versao": "1.16",
+  "versionCode": 17,
+  "notas": "Novo ícone e fundo da app: cartão de condutor e camião.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.16/Truck-Driver-Service-Card-V1-1.16.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.16",
+  "sha256": "110d4119452d3addd785329bf3e4ef1c1ca88296507f89deff5b83b836414de8"
 }
