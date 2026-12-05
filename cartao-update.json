@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.14",
-  "versionCode": 15,
-  "notas": "No recibo bruto, quando o serviço passa para o mês seguinte, os quilómetros também passam a somar no mês seguinte.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.14/Truck-Driver-Service-Card-V1-1.14.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.14",
-  "sha256": "1190b15d28bee34af09f743c8fe1b5fb0de101ffba1ad4b525f98ca3539c8605"
+  "versao": "1.15",
+  "versionCode": 16,
+  "notas": "Corrige a contagem de cargas e descargas por serviço na leitura do cartão: cada serviço conta só as operações da sua ranhura, sem arrastar as de outro serviço no mesmo veículo.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.15/Truck-Driver-Service-Card-V1-1.15.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.15",
+  "sha256": "acd033ca6574daec1ff68f16770eb8ed84edd2031b6109aa1617cc396dc6e220"
 }
