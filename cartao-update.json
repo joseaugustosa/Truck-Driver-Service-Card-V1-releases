@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.25",
-  "versionCode": 26,
-  "notas": "No Agendamento e nos Acumulados, dias com trabalho ficam bloqueados para férias e folgas.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.25/Truck-Driver-Service-Card-V1-1.25.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.25",
-  "sha256": "a363dba75b61363053c021babab6c82bbdb67fe2057f360eee08521651261620"
+  "versao": "1.26",
+  "versionCode": 27,
+  "notas": "Agendamento ano atual: só ano atual e seguintes. Acumulados: ver e marcar no ano da folga ou no ano corrente como acumulado.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.26/Truck-Driver-Service-Card-V1-1.26.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.26",
+  "sha256": "61dabd66ce59b9ae66fefb955863a35b8171453e69efed8f13d94ac85dc282be"
 }
