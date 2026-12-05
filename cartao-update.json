@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.4",
-  "versionCode": 5,
-  "notas": "Assinada com a chave nova. A licença sem validade ou com o relógio atrasado deixa de abrir a aplicação.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.4/Truck-Driver-Service-Card-V1-1.4.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.4",
-  "sha256": "14fbf7e0780605ab9bc0c00b5c76277a5fc1cdc74045257c836c9e2e395af0fb"
+  "versao": "1.14",
+  "versionCode": 15,
+  "notas": "No recibo bruto, quando o serviço passa para o mês seguinte, os quilómetros também passam a somar no mês seguinte.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.14/Truck-Driver-Service-Card-V1-1.14.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.14",
+  "sha256": "1190b15d28bee34af09f743c8fe1b5fb0de101ffba1ad4b525f98ca3539c8605"
 }
