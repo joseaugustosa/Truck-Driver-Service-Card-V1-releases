@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.16",
-  "versionCode": 17,
-  "notas": "Novo ícone e fundo da app: cartão de condutor e camião.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.16/Truck-Driver-Service-Card-V1-1.16.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.16",
-  "sha256": "110d4119452d3addd785329bf3e4ef1c1ca88296507f89deff5b83b836414de8"
+  "versao": "1.17",
+  "versionCode": 18,
+  "notas": "No Calendário há 3 ícones: Agendamento (só o ano atual), Agendamento de acumulados (anos anteriores não gozados) e Cálculo de acumulados (soma por ano e balanço do que falta).",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.17/Truck-Driver-Service-Card-V1-1.17.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.17",
+  "sha256": "d93cdad6ee8ceb1ad224d551e7b6d6cc6701d87df1f5af0233b280e00c276d73"
 }
