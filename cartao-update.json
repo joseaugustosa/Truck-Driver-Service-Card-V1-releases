@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.23",
-  "versionCode": 24,
-  "notas": "Sem marcação automática de folgas. No Agendamento ano atual, cartão de folgas por gozar: confirmar e marcar no dia útil sem trabalho mais antigo.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.23/Truck-Driver-Service-Card-V1-1.23.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.23",
-  "sha256": "7c31c95d28bba0320121c8c12520e4d76c5346e3e5ea76d3ea4d09d57539514f"
+  "versao": "1.24",
+  "versionCode": 25,
+  "notas": "Novo fundo. Folgas nunca num ano anterior; sem dia livre no ano da dívida passam a acumuladas. Cores distintas: férias azul, folga vermelho, acumuladas âmbar e lilás.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.24/Truck-Driver-Service-Card-V1-1.24.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.24",
+  "sha256": "1f87b0dd794d3ed268cd65924364f01fb8e1f375f89105c44cbd812abc43c83b"
 }
