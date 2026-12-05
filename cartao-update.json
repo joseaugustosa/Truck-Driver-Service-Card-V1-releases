@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.28",
-  "versionCode": 29,
-  "notas": "Dias bloqueados ficam transparentes. Acumulados marcam sempre com cores de férias/folgas acumuladas.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.28/Truck-Driver-Service-Card-V1-1.28.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.28",
-  "sha256": "756699e867ed2141a968117f6f7ba22f0c1361cfa56b5c1c129372e8cb604e8b"
+  "versao": "1.29",
+  "versionCode": 30,
+  "notas": "Marcações futuras ficam previstas; quando o dia passa saem das previstas e passam a gozadas. Legenda e cartões atualizados.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.29/Truck-Driver-Service-Card-V1-1.29.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.29",
+  "sha256": "555cca66f163ad0b11cc83572909893143ac77bcbeb61359b105e31d4eadcb26"
 }
