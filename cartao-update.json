@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.37",
-  "versionCode": 38,
-  "notas": "Definições do Cartão: exportar e importar dados (backup / troca de telemóvel). No calendário, domingo e feriado só a verde transparente no período IN→OUT; sábado a ciano (cor própria).",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.37/Truck-Driver-Service-Card-V1-1.37.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.37",
-  "sha256": "53b263ce4ef3743769dd72da1f546801ee8a899400c27f93b03d04cbebda35d5"
+  "versao": "1.38",
+  "versionCode": 39,
+  "notas": "Definições do Cartão: período início/fim só para o relatório. Novo ícone Sáb/Dom/Fer.: sábados, domingos e feriados na ranhura (IN→OUT) nesse intervalo, com país e tempos por categoria.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.38/Truck-Driver-Service-Card-V1-1.38.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.38",
+  "sha256": "0e04947ff90779057bad2c8598ea071cc91c6a7f92b46964d7c9b2a4447ce43d"
 }
