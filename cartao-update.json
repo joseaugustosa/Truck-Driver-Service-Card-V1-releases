@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.38",
-  "versionCode": 39,
-  "notas": "Definições do Cartão: período início/fim só para o relatório. Novo ícone Sáb/Dom/Fer.: sábados, domingos e feriados na ranhura (IN→OUT) nesse intervalo, com país e tempos por categoria.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.38/Truck-Driver-Service-Card-V1-1.38.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.38",
-  "sha256": "0e04947ff90779057bad2c8598ea071cc91c6a7f92b46964d7c9b2a4447ce43d"
+  "versao": "1.39",
+  "versionCode": 40,
+  "notas": "Relatório Sáb/Dom/Fer.: novo cartão com resumo por ano (contagens e tempos).",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.39/Truck-Driver-Service-Card-V1-1.39.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.39",
+  "sha256": "ed3b61193e921b43d0b1f62d5a3392a63b357bf16d7db3b0468637603d3f41e0"
 }
