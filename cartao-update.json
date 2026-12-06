@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.36",
-  "versionCode": 37,
-  "notas": "Sessão IN→OUT contínua (falsos OUT não partem o serviço). Domingo/feriado entre IN e OUT: CL 50ª + folga. Em Definições do Cartão dá para apagar leituras, serviços e marcas de folgas.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.36/Truck-Driver-Service-Card-V1-1.36.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.36",
-  "sha256": "6517c3d484dbd98ca98d632b66eb01a497689b450f74943858aa1fd38d749126"
+  "versao": "1.37",
+  "versionCode": 38,
+  "notas": "Definições do Cartão: exportar e importar dados (backup / troca de telemóvel). No calendário, domingo e feriado só a verde transparente no período IN→OUT; sábado a ciano (cor própria).",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.37/Truck-Driver-Service-Card-V1-1.37.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.37",
+  "sha256": "53b263ce4ef3743769dd72da1f546801ee8a899400c27f93b03d04cbebda35d5"
 }
