@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.46",
-  "versionCode": 47,
-  "notas": "Agendamento de acumulados: marcar folgas/férias também em anos seguintes ao atual.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.46/Truck-Driver-Service-Card-V1-1.46.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.46",
-  "sha256": "73c873e110409c44de0acf341e95104e2414f93f2b1fefa5ebdd29263df37875"
+  "versao": "1.47",
+  "versionCode": 48,
+  "notas": "Análise de Trabalho: resumo anual de horas e cartão para dividir cada valor pelo número de dias escolhido.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.47/Truck-Driver-Service-Card-V1-1.47.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.47",
+  "sha256": "3f512d2e8801971eb2706534b57618cbb5fb6749e69ec9a70b75738f4675b067"
 }
