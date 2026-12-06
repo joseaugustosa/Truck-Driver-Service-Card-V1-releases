@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.42",
-  "versionCode": 43,
-  "notas": "Relatório Sáb/Dom/Fer.: pesquisar dia, ordenar asc/desc, e contabilização explícita CL 50ª = 0/1 e Folga = 0/1 em cada dia.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.42/Truck-Driver-Service-Card-V1-1.42.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.42",
-  "sha256": "57d6d110573c1accc2e9b5241802da6e8f6e9b1de0671c86d5e040ec7752de66"
+  "versao": "1.43",
+  "versionCode": 44,
+  "notas": "Fundo dos ícones dos menus em laranja claro (#FFE0B2).",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.43/Truck-Driver-Service-Card-V1-1.43.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.43",
+  "sha256": "9c4ba365544bc0b0b4f08ad9c9b8cb55a68fac98d2ccd59983821c978fc65e17"
 }
