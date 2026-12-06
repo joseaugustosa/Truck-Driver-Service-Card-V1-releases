@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.43",
-  "versionCode": 44,
-  "notas": "Fundo dos ícones dos menus em laranja claro (#FFE0B2).",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.43/Truck-Driver-Service-Card-V1-1.43.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.43",
-  "sha256": "9c4ba365544bc0b0b4f08ad9c9b8cb55a68fac98d2ccd59983821c978fc65e17"
+  "versao": "1.44",
+  "versionCode": 45,
+  "notas": "Ícone da aplicação com fundo laranja claro (#FFCC80).",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.44/Truck-Driver-Service-Card-V1-1.44.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.44",
+  "sha256": "0d2176c1fe9c509668a7ab625a93fb4f5400744828df903111a5e61013ba08c7"
 }
