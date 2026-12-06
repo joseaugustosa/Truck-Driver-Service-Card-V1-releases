@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.35",
-  "versionCode": 36,
-  "notas": "Domingo/feriado com cartão na ranhura: Cláusula 50ª + folga a gozar (mesmo sem atividade). Sábado: só Cláusula 50ª. Em Origem dos dados dá para apagar leituras guardadas.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.35/Truck-Driver-Service-Card-V1-1.35.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.35",
-  "sha256": "79be0fbac5557d3543a45289f8b602b6d6ce37e21f440f4fec010340a7050939"
+  "versao": "1.36",
+  "versionCode": 37,
+  "notas": "Sessão IN→OUT contínua (falsos OUT não partem o serviço). Domingo/feriado entre IN e OUT: CL 50ª + folga. Em Definições do Cartão dá para apagar leituras, serviços e marcas de folgas.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.36/Truck-Driver-Service-Card-V1-1.36.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.36",
+  "sha256": "6517c3d484dbd98ca98d632b66eb01a497689b450f74943858aa1fd38d749126"
 }
