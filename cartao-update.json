@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.47",
-  "versionCode": 48,
-  "notas": "Análise de Trabalho: resumo anual de horas e cartão para dividir cada valor pelo número de dias escolhido.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.47/Truck-Driver-Service-Card-V1-1.47.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.47",
-  "sha256": "3f512d2e8801971eb2706534b57618cbb5fb6749e69ec9a70b75738f4675b067"
+  "versao": "1.48",
+  "versionCode": 49,
+  "notas": "Análise de Trabalho: dividir o resumo anual também por número de meses.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.48/Truck-Driver-Service-Card-V1-1.48.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.48",
+  "sha256": "412caaef2c5b66d6d1da2c71000b35bcdba91f80588a84ea799ac4273162d0d5"
 }
