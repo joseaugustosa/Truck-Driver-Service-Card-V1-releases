@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.50",
-  "versionCode": 51,
-  "notas": "Parâmetros de cálculo guardados por data de vigência: alterações ficam atribuídas a partir da data escolhida; recibos e serviços usam os valores que vigoravam nessa data.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.50/Truck-Driver-Service-Card-V1-1.50.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.50",
-  "sha256": "f848f3bd439d052b8a61c9f0966df27ca69add8eb3ceb44e10cfd5f6ee90c8c4"
+  "versao": "1.51",
+  "versionCode": 52,
+  "notas": "Histórico detalhado dos parâmetros de cálculo (ver e apagar versões) e inclusão dessas versões no backup de exportação/importação.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.51/Truck-Driver-Service-Card-V1-1.51.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.51",
+  "sha256": "1fc5cda651238fac4d5e1fb6f405a2f93a1ca1b927fae2f8c90f560c6f337925"
 }
