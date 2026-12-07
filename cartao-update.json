@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.52",
-  "versionCode": 53,
-  "notas": "Relatório por período do Cartão passa a incluir os recibos mensais detalhados (rubricas) e os respetivos totais bruto, descontos e líquido do período.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.52/Truck-Driver-Service-Card-V1-1.52.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.52",
-  "sha256": "079dccec52a0493fcb2e959f4e9fc0242a041437e8f7ff36bfd49fc2f9298aa9"
+  "versao": "1.53",
+  "versionCode": 54,
+  "notas": "Melhorias de desempenho: coleção do Cartão só quando necessário, relatório/análise sem cálculos duplicados, sessões de ranhura mais rápidas e APK só com ABIs de telemóvel.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.53/Truck-Driver-Service-Card-V1-1.53.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.53",
+  "sha256": "84ab0729371e57fce6719e74e917a4e1199cd7ca6d2a38bba9a16df0654f6373"
 }
