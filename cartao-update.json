@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.53",
-  "versionCode": 54,
-  "notas": "Melhorias de desempenho: coleção do Cartão só quando necessário, relatório/análise sem cálculos duplicados, sessões de ranhura mais rápidas e APK só com ABIs de telemóvel.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.53/Truck-Driver-Service-Card-V1-1.53.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.53",
-  "sha256": "84ab0729371e57fce6719e74e917a4e1199cd7ca6d2a38bba9a16df0654f6373"
+  "versao": "1.54",
+  "versionCode": 55,
+  "notas": "Desempenho: imagens WebP (APK mais leve), ProfileInstaller, queries Room mais leves, Recibo/Análise com um só Flow de parâmetros e ColecaoCalculo extraída do ViewModel.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.54/Truck-Driver-Service-Card-V1-1.54.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.54",
+  "sha256": "98b2538757e207c7a259e6e1784347c71803220f96efd6bdc0a5d7e1e5188447"
 }
