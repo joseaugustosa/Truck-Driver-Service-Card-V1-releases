@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.55",
-  "versionCode": 56,
-  "notas": "Turnos: nos dias sem BEGIN/END oficiais, estima inicio/fim pela atividade. Graficos: faixa 00-24h por dia do periodo (oficial vs pela atividade).",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.55/Truck-Driver-Service-Card-V1-1.55.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.55",
-  "sha256": "b04eefd709abb5f729e579ab425d455274655e0c37d38ea6ff6caf8de386c723"
+  "versao": "1.56",
+  "versionCode": 57,
+  "notas": "Novo ecrã Infrações: excesso de velocidade, horário de condução, condução+trabalho e trabalho noturno (falta grave >10h/24h). Filtro por período e tipo.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.56/Truck-Driver-Service-Card-V1-1.56.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.56",
+  "sha256": "529fde3afd928981b3b35d4d767f57d434355453285ca5f0117c6cc9d3eceafa"
 }
