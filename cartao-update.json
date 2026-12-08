@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.56",
-  "versionCode": 57,
-  "notas": "Novo ecrã Infrações: excesso de velocidade, horário de condução, condução+trabalho e trabalho noturno (falta grave >10h/24h). Filtro por período e tipo.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.56/Truck-Driver-Service-Card-V1-1.56.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.56",
-  "sha256": "529fde3afd928981b3b35d4d767f57d434355453285ca5f0117c6cc9d3eceafa"
+  "versao": "1.57",
+  "versionCode": 58,
+  "notas": "Infrações: hora e janela noturna (00h-05h) em UTC do cartão, não no fuso do telemóvel.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.57/Truck-Driver-Service-Card-V1-1.57.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.57",
+  "sha256": "ab98ae57271769a4995ed0e6a4c20b78c1d056c361a87c6cf63c46690b322b40"
 }
