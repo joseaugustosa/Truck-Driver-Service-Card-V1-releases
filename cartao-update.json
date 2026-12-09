@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.57",
-  "versionCode": 58,
-  "notas": "Infrações: hora e janela noturna (00h-05h) em UTC do cartão, não no fuso do telemóvel.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.57/Truck-Driver-Service-Card-V1-1.57.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.57",
-  "sha256": "ab98ae57271769a4995ed0e6a4c20b78c1d056c361a87c6cf63c46690b322b40"
+  "versao": "1.58",
+  "versionCode": 59,
+  "notas": "Infrações noturnas: detalhe com texto e gráficos das 10h/24h desde o início do turno (UTC). Início do turno por BEGIN ou primeira condução/trabalho.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.58/Truck-Driver-Service-Card-V1-1.58.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.58",
+  "sha256": "adfb408b95806db418fe6fc582f44651bfb4d0ef2f6be186126f5dd2babb57fa"
 }
