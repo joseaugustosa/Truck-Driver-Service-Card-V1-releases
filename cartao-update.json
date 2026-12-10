@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.59",
-  "versionCode": 60,
-  "notas": "Trabalho noturno: 24h/10h só no primeiro turno IN→OUT após descanso ≥9h, se condução/trabalho apanha 00h-05h UTC.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.59/Truck-Driver-Service-Card-V1-1.59.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.59",
-  "sha256": "e8e2a188b98289bb88fde18714b67301e9a7b2087dbbc47bcb6f8c936bb3f1f7"
+  "versao": "1.60",
+  "versionCode": 61,
+  "notas": "Trabalho noturno: qualquer turno IN→OUT que apanhe 00h-05h UTC ativa 24h desde o início do turno; condução+trabalho (também turnos seguintes) ≤10h.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.60/Truck-Driver-Service-Card-V1-1.60.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.60",
+  "sha256": "25bc39e0ecc63faa093f16f6795a6bf9e4a77a6589d080263353459eb30c292a"
 }
