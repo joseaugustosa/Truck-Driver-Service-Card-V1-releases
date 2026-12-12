@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.67",
-  "versionCode": 68,
-  "notas": "Férias: plafond automático só a partir de 2025; anos anteriores só com ajustes manuais. No ano de admissão (≥2025) usa 2 dias × mês completo (máx. 20); anos seguintes 22.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.67/Truck-Driver-Service-Card-V1-1.67.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.67",
-  "sha256": "4d73262b68fa9a5a6a2214a7fe8a68cbb0dd629c6a444d8383fb382b3edfe15a"
+  "versao": "1.68",
+  "versionCode": 69,
+  "notas": "Baixa ou licença: datas de início e fim. Os dias civis no período do recibo descontam salário base, CL 59ª, CL 61ª, CL 63ª e CL 64ª (nacional, ibérico e internacional), no cartão e no manual.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.68/Truck-Driver-Service-Card-V1-1.68.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.68",
+  "sha256": "8559453f1d86a27bcb40246d7c0a894e9d7e9af54777670637433fe2a8100b47"
 }
