@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.68",
-  "versionCode": 69,
-  "notas": "Baixa ou licença: datas de início e fim. Os dias civis no período do recibo descontam salário base, CL 59ª, CL 61ª, CL 63ª e CL 64ª (nacional, ibérico e internacional), no cartão e no manual.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.68/Truck-Driver-Service-Card-V1-1.68.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.68",
-  "sha256": "8559453f1d86a27bcb40246d7c0a894e9d7e9af54777670637433fe2a8100b47"
+  "versao": "1.69",
+  "versionCode": 70,
+  "notas": "Recibo: salário base, CL 59ª, CL 61ª, CL 63ª e CL 64ª aparecem já com a baixa descontada. Por baixo de cada rubrica fica o valor cheio e o desconto.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.69/Truck-Driver-Service-Card-V1-1.69.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.69",
+  "sha256": "162ed2b956446755fad6b5e3ae2b3c2f1ad66e40190e197da6e351ca39b002ce"
 }
