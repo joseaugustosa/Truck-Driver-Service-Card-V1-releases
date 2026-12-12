@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.69",
-  "versionCode": 70,
-  "notas": "Recibo: salário base, CL 59ª, CL 61ª, CL 63ª e CL 64ª aparecem já com a baixa descontada. Por baixo de cada rubrica fica o valor cheio e o desconto.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.69/Truck-Driver-Service-Card-V1-1.69.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.69",
-  "sha256": "162ed2b956446755fad6b5e3ae2b3c2f1ad66e40190e197da6e351ca39b002ce"
+  "versao": "1.70",
+  "versionCode": 71,
+  "notas": "No recibo líquido aparece o total já descontado por baixa. Esse total não volta a ser tirado ao líquido.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.70/Truck-Driver-Service-Card-V1-1.70.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.70",
+  "sha256": "c0a5de60d5f85b17d76ecddb70a20cbdd51e10f81b101e7206b25a37ac411cfb"
 }
