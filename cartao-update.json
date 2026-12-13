@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.70",
-  "versionCode": 71,
-  "notas": "No recibo líquido aparece o total já descontado por baixa. Esse total não volta a ser tirado ao líquido.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.70/Truck-Driver-Service-Card-V1-1.70.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.70",
-  "sha256": "c0a5de60d5f85b17d76ecddb70a20cbdd51e10f81b101e7206b25a37ac411cfb"
+  "versao": "1.71",
+  "versionCode": 72,
+  "notas": "A folga compensatória marcada como paga é calculada automaticamente: (salário base + diuturnidades + complemento da 59.ª) ÷ 30. No líquido entra só no IRS.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.71/Truck-Driver-Service-Card-V1-1.71.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.71",
+  "sha256": "df8cffe1493694d82690b2215282634eb0623bcaecc10864a014015755c36e59"
 }
