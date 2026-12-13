@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.71",
-  "versionCode": 72,
-  "notas": "A folga compensatória marcada como paga é calculada automaticamente: (salário base + diuturnidades + complemento da 59.ª) ÷ 30. No líquido entra só no IRS.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.71/Truck-Driver-Service-Card-V1-1.71.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.71",
-  "sha256": "df8cffe1493694d82690b2215282634eb0623bcaecc10864a014015755c36e59"
+  "versao": "1.72",
+  "versionCode": 73,
+  "notas": "Folga já passada no calendário, anual ou acumulada, marca a folga como gozada. Desmarcar num lado tira o outro.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.72/Truck-Driver-Service-Card-V1-1.72.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.72",
+  "sha256": "4dea66ad48e24c5e8dc66466059100b7ebdb12bcb39a52f5446dfba87affc48c"
 }
