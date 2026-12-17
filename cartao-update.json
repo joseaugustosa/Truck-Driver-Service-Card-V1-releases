@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.72",
-  "versionCode": 73,
-  "notas": "Folga já passada no calendário, anual ou acumulada, marca a folga como gozada. Desmarcar num lado tira o outro.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.72/Truck-Driver-Service-Card-V1-1.72.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.72",
-  "sha256": "4dea66ad48e24c5e8dc66466059100b7ebdb12bcb39a52f5446dfba87affc48c"
+  "versao": "1.73",
+  "versionCode": 74,
+  "notas": "No menu Cartão, Folgas passa para dentro do Calendário.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.73/Truck-Driver-Service-Card-V1-1.73.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.73",
+  "sha256": "06cfceb75c9839e9e42f4d5b4a76b4a40f92d0e4b3b7a42523ac89a3b8ea2783"
 }
