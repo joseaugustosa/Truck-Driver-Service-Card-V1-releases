@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.74",
-  "versionCode": 75,
-  "notas": "No recibo bruto e no líquido há um botão para recalcular o mês que está no ecrã.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.74/Truck-Driver-Service-Card-V1-1.74.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.74",
-  "sha256": "d6461e8b324505e309c80d91c8d03e2bbcb418ff87d9e2b59971faa1eb4b494c"
+  "versao": "1.75",
+  "versionCode": 76,
+  "notas": "No calendário do Cartão, os dias de baixa ou licença do recibo bruto ficam a castanho e não se podem marcar.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.75/Truck-Driver-Service-Card-V1-1.75.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.75",
+  "sha256": "ff72cc01b1837fd400c63e20bddb6c3967ed35b22b0cee37e28d367e707f8d4f"
 }
