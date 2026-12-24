@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.77",
-  "versionCode": 78,
-  "notas": "Em Definições → Vigência dos cálculos pode-se corrigir ou apagar um período introduzido com erro, e exportar ou importar as vigências e os valores de cada uma.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.77/Truck-Driver-Service-Card-V1-1.77.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.77",
-  "sha256": "33509a505040b63331da31d5df49cbd02a8b1200a9f89d7985f95a464af230a3"
+  "versao": "1.78",
+  "versionCode": 79,
+  "notas": "Ao importar vigências, a vigência importada fica registada e escolhe-se o dia de início. As vigências anteriores mantêm-se.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.78/Truck-Driver-Service-Card-V1-1.78.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.78",
+  "sha256": "c8574bf679fecf4f1bdb9dcd8c28bcbac36fac542a572cbc4f4be57b7459c76b"
 }
