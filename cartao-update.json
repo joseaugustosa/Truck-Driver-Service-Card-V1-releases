@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.75",
-  "versionCode": 76,
-  "notas": "No calendário do Cartão, os dias de baixa ou licença do recibo bruto ficam a castanho e não se podem marcar.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.75/Truck-Driver-Service-Card-V1-1.75.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.75",
-  "sha256": "ff72cc01b1837fd400c63e20bddb6c3967ed35b22b0cee37e28d367e707f8d4f"
+  "versao": "1.76",
+  "versionCode": 77,
+  "notas": "Os valores de cálculo das definições ficam guardados por período de vigência. Em Definições → Vigência dos cálculos pode-se terminar o período, gravar os valores novos e consultar cada vigência até à atual.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.76/Truck-Driver-Service-Card-V1-1.76.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.76",
+  "sha256": "829a40d036702d6fd91ca8432583fd4a3816c9630120e70dcd90bb61e86e5a14"
 }
