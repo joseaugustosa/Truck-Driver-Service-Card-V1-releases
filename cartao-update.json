@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.76",
-  "versionCode": 77,
-  "notas": "Os valores de cálculo das definições ficam guardados por período de vigência. Em Definições → Vigência dos cálculos pode-se terminar o período, gravar os valores novos e consultar cada vigência até à atual.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.76/Truck-Driver-Service-Card-V1-1.76.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.76",
-  "sha256": "829a40d036702d6fd91ca8432583fd4a3816c9630120e70dcd90bb61e86e5a14"
+  "versao": "1.77",
+  "versionCode": 78,
+  "notas": "Em Definições → Vigência dos cálculos pode-se corrigir ou apagar um período introduzido com erro, e exportar ou importar as vigências e os valores de cada uma.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.77/Truck-Driver-Service-Card-V1-1.77.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.77",
+  "sha256": "33509a505040b63331da31d5df49cbd02a8b1200a9f89d7985f95a464af230a3"
 }
