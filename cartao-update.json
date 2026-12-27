@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.81",
-  "versionCode": 82,
-  "notas": "Em Portugal, uma retirada de 9 horas ou mais pergunta se é outro serviço, se faz parte do anterior ou se faz parte do posterior. Faz parte do posterior: os dias desde a entrada à saída e os seguintes entram no serviço seguinte. A escolha já não bloqueia a aplicação.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.81/Truck-Driver-Service-Card-V1-1.81.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.81",
-  "sha256": "5ccf6288635122f30651a041f98bcf1b78bb1d00f1b89484effdf458fb5074b4"
+  "versao": "1.82",
+  "versionCode": 83,
+  "notas": "Em Portugal, a pergunta da retirada só aparece se o intervalo entre a saída e a entrada for de 9 horas ou mais e inferior a 24 horas. Com 24 horas ou mais, o serviço fecha sem perguntar, como antes.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.82/Truck-Driver-Service-Card-V1-1.82.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.82",
+  "sha256": "a9bfcf79007dc13a9a79a7cf1775eee71b71a9b1054350f43ecd0f174cc1b51a"
 }
