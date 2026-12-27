@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.78",
-  "versionCode": 79,
-  "notas": "Ao importar vigências, a vigência importada fica registada e escolhe-se o dia de início. As vigências anteriores mantêm-se.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.78/Truck-Driver-Service-Card-V1-1.78.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.78",
-  "sha256": "c8574bf679fecf4f1bdb9dcd8c28bcbac36fac542a572cbc4f4be57b7459c76b"
+  "versao": "1.79",
+  "versionCode": 80,
+  "notas": "Em Portugal, se entre a saída e a entrada do cartão houver 9 horas ou mais, a app pergunta se a retirada faz parte do serviço anterior ou se é outro serviço. Abaixo de 9 horas continua o mesmo serviço. Fora de Portugal não pergunta. Também é possível exportar e importar os dados descarregados do cartão no ecrã de leitura.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.79/Truck-Driver-Service-Card-V1-1.79.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.79",
+  "sha256": "6dc822e1a284f4933b34b0c81676d6584fcb835bd27a44fc592fff819e874727"
 }
