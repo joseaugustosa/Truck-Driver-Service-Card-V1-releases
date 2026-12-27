@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.80",
-  "versionCode": 81,
-  "notas": "A descarga do cartão exporta-se em ficheiro .DDD para passar a outro equipamento. A app continua a ler o .DDD da mesma forma para os cálculos.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.80/Truck-Driver-Service-Card-V1-1.80.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.80",
-  "sha256": "cb21063811e76bc3847be0a363eb25eb76bbf5fef4b737f419ae0d0f7699d95c"
+  "versao": "1.81",
+  "versionCode": 82,
+  "notas": "Em Portugal, uma retirada de 9 horas ou mais pergunta se é outro serviço, se faz parte do anterior ou se faz parte do posterior. Faz parte do posterior: os dias desde a entrada à saída e os seguintes entram no serviço seguinte. A escolha já não bloqueia a aplicação.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.81/Truck-Driver-Service-Card-V1-1.81.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.81",
+  "sha256": "5ccf6288635122f30651a041f98bcf1b78bb1d00f1b89484effdf458fb5074b4"
 }
