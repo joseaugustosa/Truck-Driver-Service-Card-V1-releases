@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.83",
-  "versionCode": 84,
-  "notas": "O Recibo Bruto mostra o total de diárias, o total de refeições e a soma dos dois. Estes valores já estão incluídos no total do recibo.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.83/Truck-Driver-Service-Card-V1-1.83.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.83",
-  "sha256": "49687ea9a8d4de00dc36959ed6065783560890baf2935b55da2728b3ba037dab"
+  "versao": "1.84",
+  "versionCode": 85,
+  "notas": "Depois de escolheres se a retirada é outro serviço, do anterior ou do posterior, podes alterar essa escolha no menu Cartão ou na Leitura do cartão.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.84/Truck-Driver-Service-Card-V1-1.84.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.84",
+  "sha256": "3e979d2d4b9bf79d652f7f266d4524aef074a660062687a2bb33892046ab565d"
 }
