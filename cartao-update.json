@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.82",
-  "versionCode": 83,
-  "notas": "Em Portugal, a pergunta da retirada só aparece se o intervalo entre a saída e a entrada for de 9 horas ou mais e inferior a 24 horas. Com 24 horas ou mais, o serviço fecha sem perguntar, como antes.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.82/Truck-Driver-Service-Card-V1-1.82.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.82",
-  "sha256": "a9bfcf79007dc13a9a79a7cf1775eee71b71a9b1054350f43ecd0f174cc1b51a"
+  "versao": "1.83",
+  "versionCode": 84,
+  "notas": "O Recibo Bruto mostra o total de diárias, o total de refeições e a soma dos dois. Estes valores já estão incluídos no total do recibo.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.83/Truck-Driver-Service-Card-V1-1.83.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.83",
+  "sha256": "49687ea9a8d4de00dc36959ed6065783560890baf2935b55da2728b3ba037dab"
 }
