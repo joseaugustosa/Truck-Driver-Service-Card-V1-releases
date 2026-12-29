@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.87",
-  "versionCode": 88,
-  "notas": "Nas Horas extra, o gráfico de cada dia mostra a soma de condução e trabalho. O que passa das 8 h do dia fica a laranja. O detalhe de cada dia também tem gráfico.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.87/Truck-Driver-Service-Card-V1-1.87.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.87",
-  "sha256": "24ece06218ccdba84825981f681d762632bd804d49bc9133e5f7ac66fdc4cfb5"
+  "versao": "1.88",
+  "versionCode": 89,
+  "notas": "No Cartão, as Horas extra passam para dentro de Análise de Trabalho. A análise anterior fica no ícone Resumo, também dentro de Análise de Trabalho.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.88/Truck-Driver-Service-Card-V1-1.88.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.88",
+  "sha256": "0e49301a7a74a9433ce59da192dc2280ca3324c0a2573b17f8adcc26997e03c8"
 }
