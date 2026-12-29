@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1 Licenças",
-  "versao": "1.5",
-  "versionCode": 6,
-  "notas": "Cada cliente pode ter até dois equipamentos na mesma licença.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/licencas-1.5/Truck-Driver-Service-Card-V1-Licencas-1.5.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/licencas-1.5",
-  "sha256": "4eadb514eed030ab78529ce59045ad9f18afe5fd2155888b9017705061167c5d"
+  "versao": "1.6",
+  "versionCode": 7,
+  "notas": "No registo da licença há o campo Nome, além do email e do telefone.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/licencas-1.6/Truck-Driver-Service-Card-V1-Licencas-1.6.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/licencas-1.6",
+  "sha256": "42834d9af356172203d47c0463f96561f3cb1a9cb49149a932c224e6929702e9"
 }
