@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.84",
-  "versionCode": 85,
-  "notas": "Depois de escolheres se a retirada é outro serviço, do anterior ou do posterior, podes alterar essa escolha no menu Cartão ou na Leitura do cartão.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.84/Truck-Driver-Service-Card-V1-1.84.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.84",
-  "sha256": "3e979d2d4b9bf79d652f7f266d4524aef074a660062687a2bb33892046ab565d"
+  "versao": "1.85",
+  "versionCode": 86,
+  "notas": "No Cartão há o ícone Horas extra: análise diária, semanal, mensal e anual com gráficos. O limite anual começa em 250 h, pode ser alterado nas Definições, e o gráfico alerta se o valor for ultrapassado.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.85/Truck-Driver-Service-Card-V1-1.85.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.85",
+  "sha256": "f09b09d3207916bf0e93a8e1c391c24c6b44612f3bd11de84f256ff8eb76f406"
 }
