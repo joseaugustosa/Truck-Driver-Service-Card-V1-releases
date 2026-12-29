@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.88",
-  "versionCode": 89,
-  "notas": "No Cartão, as Horas extra passam para dentro de Análise de Trabalho. A análise anterior fica no ícone Resumo, também dentro de Análise de Trabalho.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.88/Truck-Driver-Service-Card-V1-1.88.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.88",
-  "sha256": "0e49301a7a74a9433ce59da192dc2280ca3324c0a2573b17f8adcc26997e03c8"
+  "versao": "1.89",
+  "versionCode": 90,
+  "notas": "O manual da aplicação passa a incluir o modo Cartão e as Definições, com imagens e a explicação de cada ecrã. O modo Manual mantém o texto anterior.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.89/Truck-Driver-Service-Card-V1-1.89.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.89",
+  "sha256": "b02e7eb8fa7176d62c069318c3670e43769c25f98f8cf87a7752f8dfe75ab0dd"
 }
