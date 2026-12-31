@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.92",
-  "versionCode": 93,
-  "notas": "O valor dos KM não entra no total do recibo Bruto. Fica só informativo, quando «Calcular valor por KM» está ativo.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.92/Truck-Driver-Service-Card-V1-1.92.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.92",
-  "sha256": "9590d53333be84c0cab72dab7aba71d0e0b229a03a86207b98cf0be5d99b95da"
+  "versao": "1.93",
+  "versionCode": 94,
+  "notas": "Ao abrir, a app verifica se há atualização. Se houver, pergunta se queres instalar agora ou mais tarde.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.93/Truck-Driver-Service-Card-V1-1.93.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.93",
+  "sha256": "95259554185e3c65dacb295edf0756d76831af28aa510bdda80a5abf5fc82016"
 }
