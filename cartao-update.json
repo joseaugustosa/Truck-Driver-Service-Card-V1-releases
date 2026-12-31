@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.95",
-  "versionCode": 96,
-  "notas": "Se o serviço vem do dia anterior e termina até às 3h00 de sábado, domingo ou feriado, esse dia não paga CL 50ª nem gera folga. As horas continuam a contar. Sair à noite no sábado ou no domingo paga o dia inteiro.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.95/Truck-Driver-Service-Card-V1-1.95.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.95",
-  "sha256": "ac96d2d854ee1ec38efdb5a7738e2669013bbb856f0c61b5e5e5fce30e5e2665"
+  "versao": "1.96",
+  "versionCode": 97,
+  "notas": "No Cartão, o Relatório filtra por um ou vários serviços e mostra condução, outros trabalhos, pausas, jornada e horas extra. Os prémios ou outros já se podem adicionar no recibo do mês e no serviço.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.96/Truck-Driver-Service-Card-V1-1.96.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.96",
+  "sha256": "c1027fdc3ee8845fa6072d3bd2daa05f5738dfa54d47b27c6ac97cab994e7b3c"
 }
