@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.93",
-  "versionCode": 94,
-  "notas": "Ao abrir, a app verifica se há atualização. Se houver, pergunta se queres instalar agora ou mais tarde.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.93/Truck-Driver-Service-Card-V1-1.93.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.93",
-  "sha256": "95259554185e3c65dacb295edf0756d76831af28aa510bdda80a5abf5fc82016"
+  "versao": "1.94",
+  "versionCode": 95,
+  "notas": "No Cartão, Análise de Trabalho passa a ter Relatório: tabela por dia de trabalho, com início e fim, KM, cargas, rubricas pagas e pesquisa por ano, mês ou período.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.94/Truck-Driver-Service-Card-V1-1.94.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.94",
+  "sha256": "1ae4415f060d8f266c52283e9a849b6fcf09468f110660a340c0814aa46280a5"
 }
