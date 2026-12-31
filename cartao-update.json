@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.96",
-  "versionCode": 97,
-  "notas": "No Cartão, o Relatório filtra por um ou vários serviços e mostra condução, outros trabalhos, pausas, jornada e horas extra. Os prémios ou outros já se podem adicionar no recibo do mês e no serviço.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.96/Truck-Driver-Service-Card-V1-1.96.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.96",
-  "sha256": "c1027fdc3ee8845fa6072d3bd2daa05f5738dfa54d47b27c6ac97cab994e7b3c"
+  "versao": "1.97",
+  "versionCode": 98,
+  "notas": "No Cartão, o Relatório pode ser impresso ou guardado em PDF conforme o período e os serviços escolhidos. No mês só aparecem os serviços desse mês, e a tabela separa cada serviço com o respetivo total.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.97/Truck-Driver-Service-Card-V1-1.97.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.97",
+  "sha256": "bb9b659446c82fa30a946735ed6865e6333325955b986f9bd259954aff3109fd"
 }
