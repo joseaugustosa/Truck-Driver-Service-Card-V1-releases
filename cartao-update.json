@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.91",
-  "versionCode": 92,
-  "notas": "Ao mudar o tipo de duodécimos, o recibo Bruto do Cartão atualiza. Se escolheres sem duodécimos, as rubricas de Natal e Férias desaparecem do recibo.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.91/Truck-Driver-Service-Card-V1-1.91.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.91",
-  "sha256": "428a26de84ff8b3a0bd2bd1b090486cf16cb9c9b72067b3ff15aac825151f2b4"
+  "versao": "1.92",
+  "versionCode": 93,
+  "notas": "O valor dos KM não entra no total do recibo Bruto. Fica só informativo, quando «Calcular valor por KM» está ativo.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.92/Truck-Driver-Service-Card-V1-1.92.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.92",
+  "sha256": "9590d53333be84c0cab72dab7aba71d0e0b229a03a86207b98cf0be5d99b95da"
 }
