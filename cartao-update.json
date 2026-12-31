@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.97",
-  "versionCode": 98,
-  "notas": "No Cartão, o Relatório pode ser impresso ou guardado em PDF conforme o período e os serviços escolhidos. No mês só aparecem os serviços desse mês, e a tabela separa cada serviço com o respetivo total.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.97/Truck-Driver-Service-Card-V1-1.97.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.97",
-  "sha256": "bb9b659446c82fa30a946735ed6865e6333325955b986f9bd259954aff3109fd"
+  "versao": "1.98",
+  "versionCode": 99,
+  "notas": "No Relatório do Cartão, as colunas Início e Fim mostram só a hora, porque a data já está na primeira coluna.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.98/Truck-Driver-Service-Card-V1-1.98.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.98",
+  "sha256": "b548971c9cb76ed312a290b4c114d54063d3b5cbb6cbe9202bbb3fabaa1dedbb"
 }
