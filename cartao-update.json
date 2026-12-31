@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.89",
-  "versionCode": 90,
-  "notas": "O manual da aplicação passa a incluir o modo Cartão e as Definições, com imagens e a explicação de cada ecrã. O modo Manual mantém o texto anterior.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.89/Truck-Driver-Service-Card-V1-1.89.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.89",
-  "sha256": "b02e7eb8fa7176d62c069318c3670e43769c25f98f8cf87a7752f8dfe75ab0dd"
+  "versao": "1.90",
+  "versionCode": 91,
+  "notas": "No Cartão, o recibo Bruto soma só as rubricas. Os totais de diárias, refeições e diárias mais refeições ficam apenas como informativo.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.90/Truck-Driver-Service-Card-V1-1.90.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.90",
+  "sha256": "613b9797976e8d595872ee1c956c6c8fb2c3c71ad83197184a25363c334e4fe1"
 }
