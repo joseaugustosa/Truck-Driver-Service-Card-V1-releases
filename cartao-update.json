@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.90",
-  "versionCode": 91,
-  "notas": "No Cartão, o recibo Bruto soma só as rubricas. Os totais de diárias, refeições e diárias mais refeições ficam apenas como informativo.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.90/Truck-Driver-Service-Card-V1-1.90.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.90",
-  "sha256": "613b9797976e8d595872ee1c956c6c8fb2c3c71ad83197184a25363c334e4fe1"
+  "versao": "1.91",
+  "versionCode": 92,
+  "notas": "Ao mudar o tipo de duodécimos, o recibo Bruto do Cartão atualiza. Se escolheres sem duodécimos, as rubricas de Natal e Férias desaparecem do recibo.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.91/Truck-Driver-Service-Card-V1-1.91.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.91",
+  "sha256": "428a26de84ff8b3a0bd2bd1b090486cf16cb9c9b72067b3ff15aac825151f2b4"
 }
