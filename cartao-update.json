@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.101",
-  "versionCode": 102,
-  "notas": "Novo ícone e fundo TDS. Depois de atualizar, o ficheiro de instalação é apagado. No Relatório do Cartão, em horizontal, a janela desliza até à tabela.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.101/Truck-Driver-Service-Card-V1-1.101.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.101",
-  "sha256": "a7d6179c4767e8fc437980dbb173ba9f9b9ab970f1a0f4dc73c0e4edfc779dea"
+  "versao": "1.102",
+  "versionCode": 103,
+  "notas": "No Relatório do Cartão, em horizontal, os dados da tabela deslizam na vertical e o cabeçalho fica fixo.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.102/Truck-Driver-Service-Card-V1-1.102.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.102",
+  "sha256": "0dffd657f35dc1b96884da18d92128abf53036fc615b60ad29694c89a06630b1"
 }
