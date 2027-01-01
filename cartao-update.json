@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.100",
-  "versionCode": 101,
-  "notas": "No Cartão, se o cartão entra e sai no mesmo dia em Portugal, não há diária. Só paga as refeições cuja janela o período apanha; se não apanhar nenhuma, não paga nada.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.100/Truck-Driver-Service-Card-V1-1.100.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.100",
-  "sha256": "fa2d614675a3b114fd0214a397c6facd0458e5515a1a026e28b1199306681288"
+  "versao": "1.101",
+  "versionCode": 102,
+  "notas": "Novo ícone e fundo TDS. Depois de atualizar, o ficheiro de instalação é apagado. No Relatório do Cartão, em horizontal, a janela desliza até à tabela.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.101/Truck-Driver-Service-Card-V1-1.101.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.101",
+  "sha256": "a7d6179c4767e8fc437980dbb173ba9f9b9ab970f1a0f4dc73c0e4edfc779dea"
 }
