@@ -1,9 +1,9 @@
 {
   "aplicacao": "Truck Driver Service Card V1",
-  "versao": "1.98",
-  "versionCode": 99,
-  "notas": "No Relatório do Cartão, as colunas Início e Fim mostram só a hora, porque a data já está na primeira coluna.",
-  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.98/Truck-Driver-Service-Card-V1-1.98.apk",
-  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.98",
-  "sha256": "b548971c9cb76ed312a290b4c114d54063d3b5cbb6cbe9202bbb3fabaa1dedbb"
+  "versao": "1.99",
+  "versionCode": 100,
+  "notas": "No Recibo Bruto do Cartão, o Informativo mostra o total do valor não sujeito: o Bruto menos o valor sujeito. É só orientação e não entra em mais nenhum cálculo.",
+  "urlApk": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/download/v1.99/Truck-Driver-Service-Card-V1-1.99.apk",
+  "urlPagina": "https://github.com/joseaugustosa/Truck-Driver-Service-Card-V1-releases/releases/tag/v1.99",
+  "sha256": "a7c8a671a04b318d312985a4b46fe96371eea051a0615b7f08ad55e05ba4879b"
 }
